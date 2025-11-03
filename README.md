@@ -1,4 +1,4 @@
 # practice-demo
 this is my first git repositing
 <br>
-author - savir khan
+author - savir (jaingara)
